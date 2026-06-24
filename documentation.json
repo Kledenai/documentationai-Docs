@@ -41,6 +41,16 @@
             "icon": "home"
           },
           {
+            "group": "Conta e privacidade",
+            "pages": [
+              {
+                "title": "Exclusão de conta e dados",
+                "path": "exclusao-de-conta"
+              }
+            ],
+            "icon": "lucide-user2"
+          },
+          {
             "group": "FAQs",
             "icon": "help-circle",
             "expandable": false,
